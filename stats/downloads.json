@@ -1,75 +1,75 @@
 {
   "repository": "HakanSeven12/OpenCADStudio",
   "timezone": "Europe/Amsterdam",
-  "updated": "2026-12-06T08:49:04Z",
-  "total_downloads": 251621,
-  "downloads_today": 1051,
-  "downloads_last_hour": 559,
-  "downloads_last_7_days": 24765,
+  "updated": "2026-12-06T17:29:29Z",
+  "total_downloads": 252628,
+  "downloads_today": 2058,
+  "downloads_last_hour": 1007,
+  "downloads_last_7_days": 24487,
   "latest_release": {
     "tag": "v2026.48",
     "name": "2026.48",
     "published_at": "2026-11-29T20:12:22Z",
-    "downloads": 21765,
+    "downloads": 22715,
     "assets": [
       {
         "name": "OpenCADStudio-v2026.48-linux-aarch64.AppImage",
-        "downloads": 255,
+        "downloads": 278,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-linux-aarch64.AppImage"
       },
       {
         "name": "OpenCADStudio-v2026.48-linux-aarch64.AppImage.zsync",
-        "downloads": 43,
+        "downloads": 46,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-linux-aarch64.AppImage.zsync"
       },
       {
         "name": "OpenCADStudio-v2026.48-linux-x86_64.AppImage",
-        "downloads": 2856,
+        "downloads": 3017,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-linux-x86_64.AppImage"
       },
       {
         "name": "OpenCADStudio-v2026.48-linux-x86_64.AppImage.zsync",
-        "downloads": 1237,
+        "downloads": 1323,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-linux-x86_64.AppImage.zsync"
       },
       {
         "name": "OpenCADStudio-v2026.48-linux-x86_64.snap",
-        "downloads": 229,
+        "downloads": 237,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-linux-x86_64.snap"
       },
       {
         "name": "OpenCADStudio-v2026.48-macos-arm64.dmg",
-        "downloads": 1225,
+        "downloads": 1328,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-macos-arm64.dmg"
       },
       {
         "name": "OpenCADStudio-v2026.48-macos-x86_64.dmg",
-        "downloads": 264,
+        "downloads": 273,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-macos-x86_64.dmg"
       },
       {
         "name": "OpenCADStudio-v2026.48-web.zip",
-        "downloads": 371,
+        "downloads": 393,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-web.zip"
       },
       {
         "name": "OpenCADStudio-v2026.48-windows-arm64-installer.msi",
-        "downloads": 673,
+        "downloads": 704,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-windows-arm64-installer.msi"
       },
       {
         "name": "OpenCADStudio-v2026.48-windows-arm64-portable.exe",
-        "downloads": 473,
+        "downloads": 492,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-windows-arm64-portable.exe"
       },
       {
         "name": "OpenCADStudio-v2026.48-windows-x86_64-installer.msi",
-        "downloads": 11198,
+        "downloads": 11586,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-windows-x86_64-installer.msi"
       },
       {
         "name": "OpenCADStudio-v2026.48-windows-x86_64-portable.exe",
-        "downloads": 2941,
+        "downloads": 3038,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.48/OpenCADStudio-v2026.48-windows-x86_64-portable.exe"
       }
     ]
