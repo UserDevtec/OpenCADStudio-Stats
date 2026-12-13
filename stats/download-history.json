@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-11-13T08:09:45Z",
-    "total_downloads": 176889,
-    "latest_release": "v2026.45",
-    "latest_release_downloads": 15712
-  },
-  {
-    "timestamp": "2026-11-13T16:16:21Z",
-    "total_downloads": 177915,
-    "latest_release": "v2026.45",
-    "latest_release_downloads": 16672
-  },
-  {
-    "timestamp": "2026-11-13T21:59:58Z",
-    "total_downloads": 178557,
-    "latest_release": "v2026.45",
-    "latest_release_downloads": 17291
-  },
-  {
     "timestamp": "2026-11-14T02:10:19Z",
     "total_downloads": 178816,
     "latest_release": "v2026.45",
@@ -502,5 +484,11 @@
     "total_downloads": 277139,
     "latest_release": "v2026.49",
     "latest_release_downloads": 22722
+  },
+  {
+    "timestamp": "2026-12-13T23:11:26Z",
+    "total_downloads": 278837,
+    "latest_release": "v2026.49",
+    "latest_release_downloads": 24353
   }
 ]
