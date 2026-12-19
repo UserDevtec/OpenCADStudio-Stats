@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-11-19T16:42:36Z",
-    "total_downloads": 197637,
-    "latest_release": "v2026.46",
-    "latest_release_downloads": 14755
-  },
-  {
     "timestamp": "2026-11-19T23:14:16Z",
     "total_downloads": 198433,
     "latest_release": "v2026.46",
@@ -478,5 +472,11 @@
     "total_downloads": 303129,
     "latest_release": "v2026.51",
     "latest_release_downloads": 22451
+  },
+  {
+    "timestamp": "2026-12-19T17:50:54Z",
+    "total_downloads": 303749,
+    "latest_release": "v2026.51",
+    "latest_release_downloads": 23041
   }
 ]
