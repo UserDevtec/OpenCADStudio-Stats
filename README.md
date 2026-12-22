@@ -1,10 +1,28 @@
-# OpenCADStudio realtime download growth
+# OpenCADStudio downloads
 
-Tracks GitHub Release asset downloads for:
+GitHub release asset downloads for [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio/releases).
 
-`HakanSeven12/OpenCADStudio`
+<!-- download-stats:start -->
+Last updated **2026-12-22 10:46 UTC** · Today follows Europe/Amsterdam time.
 
-The workflow runs every 5 minutes and builds a growing cumulative line graph.
+| Last hour | Today | Last 7 days | Latest release (`v2026.52`) | All time |
+| ---: | ---: | ---: | ---: | ---: |
+| 1,515 | 2,407 | 27,912 | 6,536 | 314,906 |
+
+<!-- download-stats:end -->
+
+![Download growth over the last 24 hours](stats/download-growth-24h.svg)
+
+<details>
+<summary>Last 7 and 30 days</summary>
+
+![Download growth over the last 7 days](stats/download-growth-7d.svg)
+
+![Download growth over the last 30 days](stats/download-growth-30d.svg)
+
+</details>
+
+[Latest data](stats/downloads.json) · [History](stats/download-history.json)
 
 ## Generated graphs
 

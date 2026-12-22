@@ -316,6 +316,30 @@ def write_growth_graph(history, now_utc, period, path, title):
     )
 
 
+def update_readme(summary):
+    path = Path("README.md")
+    start = "<!-- download-stats:start -->"
+    end = "<!-- download-stats:end -->"
+    content = path.read_text(encoding="utf-8")
+    before, _, rest = content.partition(start)
+    _, marker, after = rest.partition(end)
+    if not marker or content.count(start) != 1 or content.count(end) != 1:
+        raise ValueError("Expected one pair of download stats markers in README.md")
+
+    latest = summary["latest_release"]
+    tag = latest["tag"].replace("|", "\\|").replace("`", "")
+    updated = parse_timestamp(summary["updated"]).strftime("%Y-%m-%d %H:%M UTC")
+    table = f"""
+Last updated **{updated}** · Today follows {summary["timezone"]} time.
+
+| Last hour | Today | Last 7 days | Latest release (`{tag}`) | All time |
+| ---: | ---: | ---: | ---: | ---: |
+| {summary["downloads_last_hour"]:,} | {summary["downloads_today"]:,} | {summary["downloads_last_7_days"]:,} | {latest["downloads"]:,} | {summary["total_downloads"]:,} |
+
+"""
+    path.write_text(before + start + table + end + after, encoding="utf-8")
+
+
 def main():
     STATS_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -465,6 +489,7 @@ def main():
         "Download growth, last 30 days",
     )
 
+    update_readme(summary)
     print(json.dumps(summary, indent=2))
 
 
