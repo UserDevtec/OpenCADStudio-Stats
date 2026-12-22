@@ -3,11 +3,11 @@
 GitHub release asset downloads for [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio/releases).
 
 <!-- download-stats:start -->
-Last updated **2026-12-22 10:46 UTC** · Today follows Europe/Amsterdam time.
+Last updated **2026-12-22 14:39 UTC** · Today follows Europe/Amsterdam time.
 
 | Last hour | Today | Last 7 days | Latest release (`v2026.52`) | All time |
 | ---: | ---: | ---: | ---: | ---: |
-| 1,515 | 2,407 | 27,912 | 6,536 | 314,906 |
+| 959 | 3,366 | 28,871 | 7,451 | 315,865 |
 
 <!-- download-stats:end -->
 
