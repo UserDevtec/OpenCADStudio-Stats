@@ -2,7 +2,7 @@ name: Update OpenCADStudio download growth
 
 on:
   schedule:
-    - cron: "2/5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
