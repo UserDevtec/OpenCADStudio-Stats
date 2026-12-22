@@ -330,9 +330,9 @@ def update_readme(summary):
     tag = latest["tag"].replace("|", "\\|").replace("`", "")
     updated = parse_timestamp(summary["updated"]).strftime("%Y-%m-%d %H:%M UTC")
     table = f"""
-Last updated **{updated}** · Today follows {summary["timezone"]} time.
+**{updated}**
 
-| Last hour | Today | Last 7 days | Latest release (`{tag}`) | All time |
+| Last hour | Today ({summary["timezone"]}) | Last 7 days | Latest release (`{tag}`) | All time |
 | ---: | ---: | ---: | ---: | ---: |
 | {summary["downloads_last_hour"]:,} | {summary["downloads_today"]:,} | {summary["downloads_last_7_days"]:,} | {latest["downloads"]:,} | {summary["total_downloads"]:,} |
 
