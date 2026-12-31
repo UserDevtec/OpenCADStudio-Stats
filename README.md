@@ -1,11 +1,11 @@
 # OpenCADStudio downloads
 
 <!-- download-stats:start -->
-**2026-12-30 06:32 UTC**
+**2026-12-31 06:25 UTC**
 
 | Last hour | Today (Europe/Amsterdam) | Last 7 days | Latest release (`v2026.53`) | All time |
 | ---: | ---: | ---: | ---: | ---: |
-| 6,717 | 6,717 | 33,484 | 15,790 | 352,200 |
+| 5,050 | 5,050 | 34,549 | 20,452 | 357,250 |
 
 <!-- download-stats:end -->
 
