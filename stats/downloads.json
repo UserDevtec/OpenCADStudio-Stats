@@ -1,95 +1,95 @@
 {
   "repository": "HakanSeven12/OpenCADStudio",
   "timezone": "Europe/Amsterdam",
-  "updated": "2026-12-31T06:25:20Z",
-  "total_downloads": 357250,
-  "downloads_today": 5050,
-  "downloads_last_hour": 5050,
-  "downloads_last_7_days": 34549,
+  "updated": "2027-01-01T06:57:24Z",
+  "total_downloads": 360889,
+  "downloads_today": 3639,
+  "downloads_last_hour": 3639,
+  "downloads_last_7_days": 34897,
   "latest_release": {
     "tag": "v2026.53",
     "name": "2026.53",
     "published_at": "2026-12-28T06:00:02Z",
-    "downloads": 20452,
+    "downloads": 23875,
     "assets": [
       {
         "name": "OpenCADStudio-v2026.53-android-arm64.apk",
-        "downloads": 503,
+        "downloads": 600,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-android-arm64.apk"
       },
       {
         "name": "OpenCADStudio-v2026.53-linux-aarch64.AppImage",
-        "downloads": 108,
+        "downloads": 132,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-linux-aarch64.AppImage"
       },
       {
         "name": "OpenCADStudio-v2026.53-linux-aarch64.AppImage.zsync",
-        "downloads": 20,
+        "downloads": 24,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-linux-aarch64.AppImage.zsync"
       },
       {
         "name": "OpenCADStudio-v2026.53-linux-x86_64.AppImage",
-        "downloads": 2114,
+        "downloads": 2515,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-linux-x86_64.AppImage"
       },
       {
         "name": "OpenCADStudio-v2026.53-linux-x86_64.AppImage.zsync",
-        "downloads": 745,
+        "downloads": 916,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-linux-x86_64.AppImage.zsync"
       },
       {
         "name": "OpenCADStudio-v2026.53-linux-x86_64.snap",
-        "downloads": 108,
+        "downloads": 130,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-linux-x86_64.snap"
       },
       {
         "name": "OpenCADStudio-v2026.53-macos-arm64.dmg",
-        "downloads": 725,
+        "downloads": 870,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-macos-arm64.dmg"
       },
       {
         "name": "OpenCADStudio-v2026.53-macos-x86_64.dmg",
-        "downloads": 240,
+        "downloads": 288,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-macos-x86_64.dmg"
       },
       {
         "name": "OpenCADStudio-v2026.53-plugin-compat.json",
-        "downloads": 6362,
+        "downloads": 7313,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-plugin-compat.json"
       },
       {
         "name": "OpenCADStudio-v2026.53-web.zip",
-        "downloads": 306,
+        "downloads": 409,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-web.zip"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-arm64-installer.msi",
-        "downloads": 238,
+        "downloads": 312,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-arm64-installer.msi"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-arm64-portable-lisp.zip",
-        "downloads": 30,
+        "downloads": 47,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-arm64-portable-lisp.zip"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-arm64-portable.exe",
-        "downloads": 111,
+        "downloads": 148,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-arm64-portable.exe"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-x86_64-installer.msi",
-        "downloads": 6639,
+        "downloads": 7613,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-x86_64-installer.msi"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-x86_64-portable-lisp.zip",
-        "downloads": 282,
+        "downloads": 357,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-x86_64-portable-lisp.zip"
       },
       {
         "name": "OpenCADStudio-v2026.53-windows-x86_64-portable.exe",
-        "downloads": 1921,
+        "downloads": 2201,
         "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.53/OpenCADStudio-v2026.53-windows-x86_64-portable.exe"
       }
     ]
